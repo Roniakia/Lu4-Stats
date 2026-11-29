@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29T06:55:07.950Z",
+  "updatedAt": "2026-11-29T06:55:34.474Z",
   "partitions": [
     {
       "id": "black:2026-09",
@@ -35,7 +35,7 @@
     {
       "id": "carmine:2026-11",
       "server": "carmine",
-      "updatedAt": "2026-11-29T06:38:37.032Z",
+      "updatedAt": "2026-11-29T06:55:34.251Z",
       "url": "carmine/2026-11.json"
     },
     {
