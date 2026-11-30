@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30T07:02:14.589Z",
+  "updatedAt": "2026-11-30T07:02:41.278Z",
   "partitions": [
     {
       "id": "black:2026-09",
@@ -71,7 +71,7 @@
     {
       "id": "white:2026-11",
       "server": "white",
-      "updatedAt": "2026-11-30T06:45:40.063Z",
+      "updatedAt": "2026-11-30T07:02:41.097Z",
       "url": "white/2026-11.json"
     }
   ]
