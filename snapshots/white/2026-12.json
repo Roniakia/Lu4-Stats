@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "white:2026-12",
+  "server": "white",
+  "updatedAt": "2026-12-01T00:04:21.926Z",
+  "snapshots": [
+    {
+      "id": "white-2026-12-01T00-04-21-926Z",
+      "capturedAt": "2026-12-01T00:04:21.926Z",
+      "url": "white/white-2026-12-01T00-04-21-926Z.json"
+    }
+  ]
+}
