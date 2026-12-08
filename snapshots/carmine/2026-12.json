@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "carmine:2026-12",
   "server": "carmine",
-  "updatedAt": "2026-12-08T08:51:20.848Z",
+  "updatedAt": "2026-12-08T09:08:57.099Z",
   "snapshots": [
     {
       "id": "carmine-2026-12-01T00-05-15-727Z",
@@ -2493,6 +2493,11 @@
       "id": "carmine-2026-12-08T08-51-20-848Z",
       "capturedAt": "2026-12-08T08:51:20.848Z",
       "url": "carmine/carmine-2026-12-08T08-51-20-848Z.json"
+    },
+    {
+      "id": "carmine-2026-12-08T09-08-57-099Z",
+      "capturedAt": "2026-12-08T09:08:57.099Z",
+      "url": "carmine/carmine-2026-12-08T09-08-57-099Z.json"
     }
   ]
 }
