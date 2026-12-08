@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T03:17:09.253Z",
+  "updatedAt": "2026-12-08T03:32:49.072Z",
   "partitions": [
     {
       "id": "black:2026-09",
@@ -71,7 +71,7 @@
     {
       "id": "gamma:2026-12",
       "server": "gamma",
-      "updatedAt": "2026-12-08T03:15:07.100Z",
+      "updatedAt": "2026-12-08T03:32:48.869Z",
       "url": "gamma/2026-12.json"
     },
     {
