@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "white:2026-12",
   "server": "white",
-  "updatedAt": "2026-12-13T03:52:47.502Z",
+  "updatedAt": "2026-12-13T04:10:25.030Z",
   "snapshots": [
     {
       "id": "white-2026-12-01T00-04-21-926Z",
@@ -4688,6 +4688,11 @@
       "id": "white-2026-12-13T03-52-47-502Z",
       "capturedAt": "2026-12-13T03:52:47.502Z",
       "url": "white/white-2026-12-13T03-52-47-502Z.json"
+    },
+    {
+      "id": "white-2026-12-13T04-10-25-030Z",
+      "capturedAt": "2026-12-13T04:10:25.030Z",
+      "url": "white/white-2026-12-13T04-10-25-030Z.json"
     }
   ]
 }
