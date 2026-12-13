@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "black:2026-12",
   "server": "black",
-  "updatedAt": "2026-12-13T07:41:43.274Z",
+  "updatedAt": "2026-12-13T07:59:15.566Z",
   "snapshots": [
     {
       "id": "black-2026-12-01T00-04-48-525Z",
@@ -4643,6 +4643,11 @@
       "id": "black-2026-12-13T07-41-43-274Z",
       "capturedAt": "2026-12-13T07:41:43.274Z",
       "url": "black/black-2026-12-13T07-41-43-274Z.json"
+    },
+    {
+      "id": "black-2026-12-13T07-59-15-566Z",
+      "capturedAt": "2026-12-13T07:59:15.566Z",
+      "url": "black/black-2026-12-13T07-59-15-566Z.json"
     }
   ]
 }
