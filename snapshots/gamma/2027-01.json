@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "gamma:2027-01",
+  "server": "gamma",
+  "updatedAt": "2027-01-01T00:07:38.643Z",
+  "snapshots": [
+    {
+      "id": "gamma-2027-01-01T00-07-38-643Z",
+      "capturedAt": "2027-01-01T00:07:38.643Z",
+      "url": "gamma/gamma-2027-01-01T00-07-38-643Z.json"
+    }
+  ]
+}
