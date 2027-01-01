@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "gamma:2027-01",
   "server": "gamma",
-  "updatedAt": "2027-01-01T01:41:31.882Z",
+  "updatedAt": "2027-01-01T01:57:09.660Z",
   "snapshots": [
     {
       "id": "gamma-2027-01-01T00-07-38-643Z",
@@ -38,6 +38,11 @@
       "id": "gamma-2027-01-01T01-41-31-882Z",
       "capturedAt": "2027-01-01T01:41:31.882Z",
       "url": "gamma/gamma-2027-01-01T01-41-31-882Z.json"
+    },
+    {
+      "id": "gamma-2027-01-01T01-57-09-660Z",
+      "capturedAt": "2027-01-01T01:57:09.660Z",
+      "url": "gamma/gamma-2027-01-01T01-57-09-660Z.json"
     }
   ]
 }
